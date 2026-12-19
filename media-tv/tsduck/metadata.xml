@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person">
+    <email>g5rkt@hygri.net</email>
+    <name>Jason G5RKT</name>
+  </maintainer>
+  <longdescription>
+    TSDuck is a toolkit for MPEG transport streams used in digital television
+    systems (DVB, ATSC, ISDB, SCTE). It provides command-line tools plus the
+    tsp pipeline processor, extensible via plugins, along with C++, Python, and
+    Java libraries for TS manipulation.
+  </longdescription>
+  <slots>
+    <slot name="*">
+      Each upstream release has its own slot, installed under
+      /usr/lib/tsduck, so that several versions can be used side by side.
+      Commands are available as name-slot, for example tsp-3.44.
+    </slot>
+  </slots>
+  <use>
+    <flag name="curl">HTTP/HTTPS input support via net-misc/curl</flag>
+    <flag name="dektec">Dektec ASI/modulator hardware support (requires out-of-tree Dektec DTAPI SDK)</flag>
+    <flag name="hides">HiDes USB modulator hardware support (needs the out-of-tree HiDes kernel driver at runtime)</flag>
+    <flag name="doc">Build HTML user and developer guides (requires asciidoctor)</flag>
+    <flag name="hwaccel">Enable CPU hardware acceleration (AES-NI, CRC32C, etc.)</flag>
+    <flag name="java">Build Java bindings (JNI)</flag>
+    <flag name="libedit">Interactive command-line editing via dev-libs/libedit</flag>
+    <flag name="openssl">Cryptographic support (scrambling, ATIS IDSA, etc.) via dev-libs/openssl</flag>
+    <flag name="python">Build Python bindings</flag>
+    <flag name="rist">RIST reliable transport protocol support via net-libs/librist</flag>
+    <flag name="smartcard">Smartcard reader support via sys-apps/pcsc-lite</flag>
+    <flag name="srt">SRT (Secure Reliable Transport) support via net-libs/srt</flag>
+    <flag name="vatek">VATek/AstroMeta USB modulator hardware support (requires dev-libs/libusb)</flag>
+    <flag name="zlib">zlib compression support; without this flag an embedded fallback is used</flag>
+  </use>
+  <upstream>
+    <remote-id type="github">tsduck/tsduck</remote-id>
+  </upstream>
+</pkgmetadata>
