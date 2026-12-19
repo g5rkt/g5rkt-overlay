@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+  <maintainer type="person">
+    <email>g5rkt@hygri.net</email>
+    <name>Jason G5RKT</name>
+  </maintainer>
+  <longdescription>
+    Waveform is an OBS Studio source plugin that renders a real-time audio
+    spectrum or waveform visualisation of any audio source or the output bus.
+    Its source ID is phandasm_waveform_source.
+  </longdescription>
+  <upstream>
+    <remote-id type="github">phandasm/waveform</remote-id>
+    <bugs-to>https://github.com/phandasm/waveform/issues</bugs-to>
+  </upstream>
+</pkgmetadata>
